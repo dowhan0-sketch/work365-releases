@@ -1,0 +1,12 @@
+package: kr.co.tire365.vehicledb
+dbVersion: 519
+dbRevision: 1
+schemaVersion: 5
+minAppVersionCode: 20318
+strictBytes: 57462784
+strictSha256: ff454f236f4570db866cda3947d32bcc20804157e5d5735bcb0b54b7bac7ad46
+strictUrl: https://github.com/dowhan0-sketch/work365-releases/releases/download/db-v519-r1/DB.AD.v519.r1.strict.db
+compatBytes: 57462784
+compatSha256: 2c8d44dd5f6321a055f42b22456fd727b888fb3ebcbabc14c947a67448f02d98
+compatUrl: https://github.com/dowhan0-sketch/work365-releases/releases/download/db-v519-r1/DB.AD.v519.r1.compat.db
+signature: tZ8cQqwH3l0Cfasie1fXMB3YkM3RQd5l4EqL5KVLAyA1Njpn02nHolMsdXeGGhEPz4vkGWzyfs/6DPauZkJw7bRMKGIh/ia0alOo0go/s8WVSUPAmafVbr1tXptqHm2ZMNN3wBA4XMiy8PGR0drqGV6wE0/DyDWgcQpynU6zGBQLuUoFfdiJwn/GgVZHuu5V5wwPzgCjGLIzyj/u1yf6F6zpfljGYut1zk7h46QEcXeJMm/4pCDQjoZiS3c6zvzk92sLQrRAphK8JS3DZ2qAJzcH7Tj5RUql8fTsK3Hm4y6DdOdrjGWRmK8w97OYPJbtO7YVJlMZd6vtOOuzbH+YMRGn51uppxxwQJib5lsVJu0VP78J78Tovdv9HYd7etHFuEfgYvpAg2hi8b/T3WW7smp+FFJthrpvS1CcDroDm36fg4VnmFKeIF0t4k7NQVpQbhet7db7CZbszBKKjDSZZgYtkPSK7UWw47OitJWOfh86AYRG/V8Jpj73Pvpd2Cqh
